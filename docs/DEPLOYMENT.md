@@ -307,6 +307,7 @@ sudo -u postgres dropdb adsdashboard_restore
 | Symptom                             | Check                                                                                                                                              |
 | ----------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **502 Bad Gateway**                 | App down: `pm2 status`, `pm2 logs ads-dashboard`. Restart: `pm2 reload ecosystem.config.cjs`.                                                      |
+| **403 Forbidden (Apache page)**     | Apache ≥2.4.59 (EA4-418) blocks the `[P]` proxy flag in `.htaccess`. Add `RewriteOptions AllowPerDirProxy` above the proxy rule in the docroot `.htaccess` (or set it in the vhost via a cPanel Include). Also confirm `/home/<CPUSER>` is `711`. Check: `tail /etc/apache2/logs/error_log`. |
 | **AutoSSL won't issue**             | DNS not pointing yet, or `/.well-known/` is being proxied — confirm the exclusion is in place; re-run AutoSSL.                                     |
 | **`next build` runs out of memory** | Add swap, or build with `NODE_OPTIONS=--max-old-space-size=1536 npm run build`.                                                                    |
 | **Daily sync didn't run**           | `pm2 logs` for `[cron]`; check `sync_logs`. For restart-proof scheduling, set `CRON_ENABLED=false` and add a host cron calling `npm run sync:all`. |

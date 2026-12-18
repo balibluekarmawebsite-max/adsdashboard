@@ -10,6 +10,13 @@
 
 RewriteEngine On
 
+# Apache 2.4.59+ (EasyApache EA4-418) disabled the [P] proxy flag inside
+# .htaccess by default, which makes the reverse-proxy rule below return 403.
+# This re-enables it for this directory. If your host forbids this directive in
+# .htaccess, set it in the vhost via a cPanel Include instead (see Option B /
+# docs/DEPLOYMENT.md §8 & §14).
+RewriteOptions AllowPerDirProxy
+
 # Force HTTPS, but let cPanel AutoSSL validate over HTTP via /.well-known/.
 RewriteCond %{HTTPS} !=on
 RewriteCond %{REQUEST_URI} !^/\.well-known/
