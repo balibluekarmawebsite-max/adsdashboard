@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Blue Karma Ads Dashboard",
   description:
-    "Unified Google & Meta advertising analytics for Blue Karma properties — pulled daily into one dashboard.",
+    "Unified Google, Meta & OpenAI advertising analytics for Blue Karma properties — pulled daily into one dashboard.",
   // Google Search Console site-verification (renders the google-site-verification
   // meta tag into <head> on every page, including the home page Google checks).
   verification: {

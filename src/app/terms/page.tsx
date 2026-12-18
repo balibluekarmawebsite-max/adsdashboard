@@ -9,7 +9,7 @@ const COMPANY = "Blue Karma Secrets";
 const APP_NAME = "Blue Karma Ads Dashboard";
 const CONTACT_EMAIL = "privacy@bluekarmasecrets.com"; // change to your preferred inbox
 const JURISDICTION = "the Republic of Indonesia";
-const LAST_UPDATED = "19 August 2026";
+const LAST_UPDATED = "18 December 2026";
 
 export const metadata: Metadata = {
   title: `Terms of Service · ${APP_NAME}`,
@@ -50,8 +50,9 @@ export default function TermsOfServicePage() {
 
           <Section title="The Service">
             <p>
-              The Service retrieves and displays advertising performance data from our own Google Ads
-              and Meta (Facebook and Instagram) advertising accounts, unifies it into a single
+              The Service retrieves and displays advertising performance data from our own Google Ads,
+              Meta (Facebook and Instagram), and OpenAI (ChatGPT Ads) advertising accounts, unifies it
+              into a single
               dashboard, and generates plain-language summaries of that data. It is an internal
               reporting tool and is not offered to the general public.
             </p>
@@ -73,13 +74,13 @@ export default function TermsOfServicePage() {
               <li>share your access, or grant access to anyone not authorized by {COMPANY};</li>
               <li>attempt to gain unauthorized access to the Service, its data, or its infrastructure, or to disrupt or interfere with its operation;</li>
               <li>copy, scrape, reverse engineer, or resell the Service or its data; or</li>
-              <li>use the Service in violation of any applicable law or of the terms of the underlying advertising platforms (Google and Meta).</li>
+              <li>use the Service in violation of any applicable law or of the terms of the underlying advertising platforms (Google, Meta, and OpenAI).</li>
             </ul>
           </Section>
 
           <Section title="Third-party platforms and data accuracy">
             <p>
-              The Service relies on data provided by Google and Meta through their advertising APIs.
+              The Service relies on data provided by Google, Meta, and OpenAI through their advertising APIs.
               Your use of that data through the Service is also subject to those platforms&rsquo; own
               terms and policies. Reported figures may be delayed, estimated, or restated by the
               platforms, and may differ from the numbers shown in the platforms&rsquo; native

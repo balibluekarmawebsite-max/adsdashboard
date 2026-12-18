@@ -31,7 +31,7 @@ export default function Home() {
 
         <p className="text-muted-foreground mt-4 max-w-lg text-lg leading-relaxed text-balance">
           The internal advertising analytics dashboard for Blue Karma Secrets. It securely connects
-          to our own Google Ads and Meta (Facebook &amp; Instagram) accounts to pull daily campaign
+          to our own Google Ads, Meta (Facebook &amp; Instagram), and OpenAI (ChatGPT Ads) accounts to pull daily campaign
           performance — spend, reach, conversions, and ROAS — and unifies it across our properties in
           one private view.
         </p>

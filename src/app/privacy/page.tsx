@@ -10,11 +10,11 @@ import { Logo } from "@/components/brand/logo";
 const COMPANY = "Blue Karma Secrets";
 const APP_NAME = "Blue Karma Ads Dashboard";
 const CONTACT_EMAIL = "privacy@bluekarmasecrets.com"; // change to your preferred inbox
-const LAST_UPDATED = "19 August 2026";
+const LAST_UPDATED = "18 December 2026";
 
 export const metadata: Metadata = {
   title: `Privacy Policy · ${APP_NAME}`,
-  description: `How ${APP_NAME} collects, uses, and protects data, including data accessed through the Google and Meta advertising APIs.`,
+  description: `How ${APP_NAME} collects, uses, and protects data, including data accessed through the Google, Meta, and OpenAI advertising APIs.`,
 };
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
@@ -45,7 +45,8 @@ export default function PrivacyPolicyPage() {
             This Privacy Policy explains how {COMPANY} (&ldquo;we&rdquo;, &ldquo;us&rdquo;) handles
             information within {APP_NAME} (the &ldquo;Service&rdquo;), an internal analytics dashboard
             we operate to review the performance of <strong>our own</strong> advertising accounts on
-            Google Ads and Meta (Facebook and Instagram). The Service is used by authorized {COMPANY}{" "}
+            Google Ads, Meta (Facebook and Instagram), and OpenAI (ChatGPT Ads). The Service is used
+            by authorized {COMPANY}{" "}
             team members only; it is not a consumer product and is not open to public sign-up.
           </p>
 
@@ -62,9 +63,9 @@ export default function PrivacyPolicyPage() {
                 the personal information of the people who saw or clicked our ads.
               </li>
               <li>
-                <strong>Platform access tokens.</strong> The OAuth refresh token (Google) and system
-                user token (Meta) that let the Service read our reporting data. These are stored{" "}
-                <strong>encrypted</strong> and are never shown in the interface.
+                <strong>Platform access tokens.</strong> The OAuth refresh token (Google), system
+                user token (Meta), and API key (OpenAI Ads) that let the Service read our reporting
+                data. These are stored <strong>encrypted</strong> and are never shown in the interface.
               </li>
               <li>
                 <strong>A sign-in session cookie.</strong> Set after you log in, solely to keep you
@@ -138,6 +139,15 @@ export default function PrivacyPolicyPage() {
             </p>
           </Section>
 
+          <Section title="OpenAI (ChatGPT) advertising data">
+            <p>
+              We read reporting insights for our own OpenAI (ChatGPT Ads) ad account using an API key
+              scoped to that account, with read-only reporting access. As with Google and Meta, this
+              is campaign-level performance data only (spend, impressions, clicks, and dates), is used
+              solely to display our advertising performance, and is not shared or sold.
+            </p>
+          </Section>
+
           <Section title="Where data is stored and how we protect it">
             <p>
               The Service is self-hosted on infrastructure we control. Reporting data is stored in our
@@ -152,7 +162,7 @@ export default function PrivacyPolicyPage() {
             <p>
               We do not sell or rent information, and we do not share it with third parties for their
               own purposes. Data is exchanged only with the advertising platforms whose reporting we
-              read (Google and Meta) in order to operate the Service.
+              read (Google, Meta, and OpenAI) in order to operate the Service.
             </p>
           </Section>
 
